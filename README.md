@@ -7,10 +7,13 @@ Simple Python café ordering app. Customers can:
 - Get a receipt
 
 ## Run it
+
 ```bash
 python src/main.py
+```
 
-#Test it
-#bash
-#Copy code
-#python -m unittest discover
+## Test it
+
+```bash
+python -m unittest discover
+```
