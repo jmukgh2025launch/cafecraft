@@ -1,0 +1,2 @@
+#Even if you’re not using packages yet, this file is good practice. If you later add packages like tkinter or pytest, run:
+#pip freeze > requirements.txt

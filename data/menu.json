@@ -1,0 +1,13 @@
+{
+  "cappuccino": {"price": 3.5, "category": "drink"},
+  "coffee": {"price": 3.0, "category": "drink"},
+  "tea": {"price": 2.0, "category": "drink"},
+  "croissant": {"price": 2.5, "category": "pastry"},
+  "cake slice": {"price": 3.5, "category": "pastry"},
+  "cinnamon swirl": {"price": 2.5, "category": "pastry"},
+  "yum yum": {"price": 2.0, "category": "pastry"},
+  "cereal bar": {"price": 1.5, "category": "snack"},
+  "yoghurt bowl": {"price": 3.0, "category": "snack"},
+  "Kettle crisps": {"price": 1.5, "category": "snack"},
+  "McCoys crisps": {"price": 1.5, "category": "snack"}
+}
